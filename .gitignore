@@ -1,0 +1,18 @@
+venv/
+.venv/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+.streamlit/secrets.toml
+
+# Project dataset and trained model
+data/
+models/
+
+# Editor and OS files
+.vscode/
+.DS_Store
+Thumbs.db
